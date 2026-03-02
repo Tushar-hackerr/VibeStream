@@ -1,0 +1,5 @@
+{
+  "name": "VibeStream",
+  "description": "A secure, high-performance video calling and real-time chat platform designed for the next generation. Features end-to-end encrypted messaging and crystal-clear video calls.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
